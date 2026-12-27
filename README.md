@@ -8,4 +8,4 @@ My personal portfolio website. I'm a BSCS student learning web development.
 - HTML
 - CSS
 - JavaScript
-- Made with help from AI
+  
